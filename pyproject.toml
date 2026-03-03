@@ -1,0 +1,15 @@
+[project]
+name = "ltm-amey-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.14.0",
+    "openpyxl>=3.1.0",
+    "pandas>=2.0.0",
+    "plotly>=5.18.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.32.0",
+    "tabulate>=0.9.0",
+]
